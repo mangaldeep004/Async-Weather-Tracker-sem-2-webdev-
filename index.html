@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    Event Planner
+  </header>
+
+  <div class="container">
+    <!-- Form Card -->
+    <div class="card form-card">
+      <h3>Add Event</h3>
+      <form id="eventForm">
+        <label for="title">Event Title</label>
+        <input type="text" id="title" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+
+        <label for="time">Time</label>
+        <input type="time" id="time">
+
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="work">Work</option>
+          <option value="personal">Personal</option>
+          <option value="holiday">Holiday</option>
+        </select>
+
+        <label for="desc">Description</label>
+        <textarea id="desc"></textarea>
+
+        <button type="submit">Add Event</button>
+      </form>
+    </div>
+
+    <!-- Events Card -->
+    <div class="card events-card">
+      <h3>Upcoming Events</h3>
+      <div class="actions">
+        <button id="clearEvents">Clear All</button>
+        <button id="sortEvents">Sort by Date</button>
+      </div>
+
+      <div id="eventsList">
+        <p id="emptyMsg">No events added yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
